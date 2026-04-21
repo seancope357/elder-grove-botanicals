@@ -1,0 +1,27 @@
+name: Feature Request
+description: Propose a new capability or improvement
+title: "feat: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement
+      description: What outcome do you need?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Describe the preferred implementation.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Business Impact
+      description: Why does this matter now?
+    validations:
+      required: true
